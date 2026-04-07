@@ -1,0 +1,14 @@
+com\hotel\model\Room.class
+com\hotel\service\HotelService.class
+com\hotel\ui\SearchPanel.class
+com\hotel\ui\Dashboard.class
+com\hotel\ui\CheckoutPanel.class
+com\hotel\util\BillGenerator.class
+com\hotel\model\Customer.class
+com\hotel\Main.class
+com\hotel\ui\BookingPanel.class
+com\hotel\ui\BookingsListPanel.class
+com\hotel\ui\CustomerPage.class
+com\hotel\ui\OverviewPanel.class
+com\hotel\ui\ReportsPanel.class
+com\hotel\ui\RoomPanel.class

@@ -1,0 +1,192 @@
+/* ═══════════════════════════════════════════════════════════
+   GRAND HORIZON — FINAL WORKING CSS
+   (Original Theme + Sidebar Visibility Fix)
+   ═══════════════════════════════════════════════════════════ */
+
+/* ROOT */
+.root {
+    -fx-font-family: "Segoe UI", sans-serif;
+    -fx-background-color: #eef2f7;
+}
+
+/* SIDEBAR */
+.sidebar {
+    -fx-background-color: #0d214c;
+    -fx-padding: 24 18 24 22;
+    -fx-pref-width: 230px;
+}
+
+/* FIXED: Sidebar text visibility */
+.sidebar .button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #e6edf7; /* brighter */
+    -fx-font-size: 13.5px;
+    -fx-font-weight: 500;
+}
+
+.sidebar .button:hover {
+    -fx-background-color: #243659;
+    -fx-text-fill: #ffffff;
+}
+
+/* Section labels (MAIN, ROOMS, etc.) */
+.sidebar .label {
+    -fx-text-fill: #9fb3c8;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+}
+
+/* TITLE + SUBTITLE */
+.title {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ffffff;
+}
+
+.subtitle {
+    -fx-font-size: 12px;
+    -fx-text-fill: #cfd9e6;
+}
+
+/* MAIN */
+.main-content {
+    -fx-background-color: #eef2f7;
+    -fx-padding: 38 44;
+}
+
+/* HEADINGS */
+.page-title {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #0f1f3d;
+}
+
+.page-subtitle {
+    -fx-font-size: 13px;
+    -fx-text-fill: #7a92b0;
+}
+
+.section-heading {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #0f1f3d;
+}
+
+/* CARD */
+.card {
+    -fx-background-color: #ffffff;
+    -fx-padding: 24;
+    -fx-background-radius: 16;
+    -fx-border-radius: 16;
+    -fx-border-color: #dde6f0;
+    -fx-border-width: 1;
+}
+
+/* CARD TEXT */
+.card-value {
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #0f1f3d;
+}
+
+.card-label {
+    -fx-font-size: 12px;
+    -fx-text-fill: #7a92b0;
+}
+
+/* BUTTON */
+.button {
+    -fx-background-color: #2563eb;
+    -fx-text-fill: #ffffff;
+    -fx-font-weight: bold;
+    -fx-background-radius: 9;
+    -fx-padding: 10 20;
+}
+
+.button:hover {
+    -fx-background-color: #1d4ed8;
+}
+
+/* INPUT */
+.text-field,
+.combo-box {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #c8d8ea;
+    -fx-border-radius: 9;
+    -fx-background-radius: 9;
+    -fx-padding: 10;
+}
+
+.text-field:focused,
+.combo-box:focused {
+    -fx-border-color: #2563eb;
+}
+
+/* ================= TABLE ================= */
+
+/* HEADER ROW */
+.header-row {
+    -fx-background-color: #1b2a4a;
+}
+
+/* HEADER TEXT */
+.header-text {
+    -fx-text-fill: #ffffff;
+    -fx-font-weight: bold;
+}
+
+/* NORMAL ROW */
+.row {
+    -fx-border-color: transparent transparent #edf2f8 transparent;
+}
+
+/* HOVER */
+.row:hover {
+    -fx-background-color: #f8fafc;
+}
+
+/* LABEL */
+.label {
+    -fx-text-fill: #2c3e60;
+}
+
+/* ================= FEATURES ================= */
+
+/* INPUT ERROR */
+.input-error {
+    -fx-border-color: #dc2626;
+    -fx-background-color: #fff5f5;
+}
+
+/* INPUT SUCCESS */
+.input-success {
+    -fx-border-color: #059669;
+    -fx-background-color: #f0fdf4;
+}
+
+/* STATUS TEXT */
+.status-available {
+    -fx-text-fill: #059669;
+    -fx-font-weight: bold;
+}
+
+.status-occupied {
+    -fx-text-fill: #dc2626;
+    -fx-font-weight: bold;
+}
+
+/* ALERT SUCCESS */
+.alert-success {
+    -fx-background-color: #d1fae5;
+    -fx-text-fill: #065f46;
+    -fx-padding: 8 12;
+    -fx-background-radius: 8;
+}
+
+/* ALERT ERROR */
+.alert-danger {
+    -fx-background-color: #fee2e2;
+    -fx-text-fill: #991b1b;
+    -fx-padding: 8 12;
+    -fx-background-radius: 8;
+}
